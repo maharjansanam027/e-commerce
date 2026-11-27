@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer components{
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-5 py-2.5 font-semibold text-white transition hover:brightness-110 active:scale-95 disabled:opacity-50}
+.btn2{@apply rounded-xl border border-neutral-300 px-4 py-2 font-medium transition hover:border-brand hover:text-brand dark:border-neutral-700}
+.inp{@apply w-full rounded-xl border border-neutral-300 bg-transparent px-4 py-2.5 outline-none focus:border-brand dark:border-neutral-700}
+.card{@apply rounded-2xl border border-neutral-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-900}
+.skel{@apply animate-pulse rounded-xl bg-neutral-200 dark:bg-neutral-800}}
